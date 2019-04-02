@@ -13,4 +13,4 @@ Silver Surfer (Sarah) | 192.168.0.33 | Win 10 | Attic
 Name | IP | OS | Location
 -|-|-|-
 Pinky Pie (Kids) | ? | Win 10 | Study
-`osmc-tobias` | ? | OSMC (Kodi Krypton - 17.6) | Attic
+`osmc-tobias` | 192.168.0.105 | OSMC (Kodi Krypton - 17.6) | Attic
