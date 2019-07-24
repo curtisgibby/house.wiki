@@ -19,4 +19,5 @@ Pinky Pie (Kids) | ? | Win 10 | Study
 ### Routers
 
 Name | IP | Username | Password
+-|-|-|-
 CenturyLink Zyxel C1100Z | 192.168.0.1 | `admin` | `6eDca78b`
