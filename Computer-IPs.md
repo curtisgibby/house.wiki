@@ -15,3 +15,8 @@ Name | IP | OS | Location
 -|-|-|-
 Pinky Pie (Kids) | ? | Win 10 | Study
 `osmc-tobias` | 192.168.0.105 | OSMC (Kodi Krypton - 17.6) | Attic
+
+### Routers
+
+Name | IP | Username | Password
+CenturyLink Zyxel C1100Z | 192.168.0.1 | `admin` | `6eDca78b`
