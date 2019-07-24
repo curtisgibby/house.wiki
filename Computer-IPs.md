@@ -7,7 +7,7 @@ Black Panther (Curtis) | 192.168.0.31 | Win 10 | Study
 `libreelec-master` | 192.168.0.50 | LibreElec 9.0.1 (Kodi Leia - 18.1) | Master
 `libreelec-family` | 192.168.0.63 | LibreElec 9.0.1 (Kodi Leia - 18.1), SSH password `Pathfire1` | Family Room
 Silver Surfer (Sarah) | 192.168.0.33 | Win 10 | Attic
-`slenderman` | 192.168.0.60 | raspian (buster) | Study
+`slenderman` | 192.168.0.60 | raspian (buster), SSH password `minecraft` | Study
 
 ### Dynamic IPs
 
