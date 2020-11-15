@@ -12,8 +12,8 @@ Silver Surfer (Kids) | 192.168.0.33 | Win 10 | Study
 
 Name | IP | OS | Location | External Port
 -|-|-|-|-
-Pinky Pie (Kids) | ? | Win 10 | Study | `8183`
-`osmc-tobias` | 192.168.0.105 | OSMC (Kodi Krypton - 17.6) | Attic
+Pinky Pie (Kids) | ? | Win 10 | Study
+`osmc-tobias` | 192.168.0.105 | OSMC (Kodi Krypton - 17.6) | Attic | `8183`
 
 ### Routers
 
