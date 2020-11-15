@@ -11,7 +11,7 @@ Silver Surfer (Kids) | 192.168.0.33 | Win 10 | Study
 ### Dynamic IPs
 
 Name | IP | OS | Location
--|-|-|-|-
+-|-|-|-
 Pinky Pie (Kids) | ? | Win 10 | Study
 `osmc-tobias` | 192.168.0.105 | OSMC (Kodi Krypton - 17.6) | Attic
 
