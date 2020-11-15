@@ -20,4 +20,4 @@ Pinky Pie (Kids) | ? | Win 10 | Study
 Name | IP | Username | Password | Location
 -|-|-|-|-
 CenturyLink Zyxel C1100Z | 192.168.0.1 | `admin` | `6eDca78b` | Basement Laundry Room
-Netgear Nighthawk R7000 | 192.160.0.2 | `admin` | `qQ9@DGRGxPHN6aSEBJ$H^L12` | Study
+Netgear Nighthawk R7000 | 192.160.0.2 | `admin` | `qQ9@DGRGxPHN6aSEBJ$H^L12` | Master Bedroom
