@@ -9,12 +9,6 @@ Black Panther (Curtis) | 192.168.0.31 | Win 10 | Study
 `libreelec-attic` | 192.168.0.86 | LibreElec 9.2.6 (Kodi Leia - 18.9) | Attic
 Silver Surfer (Kids) | 192.168.0.33 | Win 10 | Study
 
-### Dynamic IPs
-
-Name | IP | OS | Location
--|-|-|-
-Pinky Pie (Kids) | ? | Win 10 | Study
-
 ### Routers
 
 Name | IP | Username | Password | Location
