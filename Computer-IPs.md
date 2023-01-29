@@ -4,7 +4,7 @@ Name | IP | OS | Location
 -|-|-|-
 Abigail (Sarah) | 192.168.0.99 | Win 10 | Attic
 Black Panther (Curtis) | 192.168.0.31 | Win 10 | Study
-`libreelec-master` | 192.168.0.50 | LibreElec 10.0.4 (Kodi Leia - 19.5), SSH password `TableHorseManLamp!` (includes Pi-hole) | Master
+`libreelec-master` | 192.168.0.50 | LibreElec 10.0.4 (Kodi Leia - 19.5), SSH password `TableHorseManLamp!` (includes [Pi-hole](http://192.168.0.50:8081/admin/)) | Master
 `libreelec-family` | 192.168.0.63 | LibreElec 10.0.2 (Kodi Leia - 19.4), SSH password `TableHorseManLamp!` | Family Room
 `libreelec-attic` | 192.168.0.86 | LibreElec 10.0.2 (Kodi Leia - 19.4), SSH password `TableHorseManLamp!` | Attic
 Silver Surfer (Kids) | 192.168.0.33 | Win 10 | Study
