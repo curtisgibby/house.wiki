@@ -9,7 +9,7 @@ Gonk (Curtis) | 192.168.0.131 | Win 10 | Study
 `libreelec-family` | 192.168.0.63 | LibreElec 11.0.1 (Kodi Nexus - 20.1), SSH password `TableHorseManLamp!` | Family Room
 `libreelec-attic` | 192.168.0.86 | LibreElec 11.0.1 (Kodi Nexus - 20.1), SSH password `TableHorseManLamp!` | Attic
 Silver Surfer (Kids) | 192.168.0.33 | Win 10 | Study
-WD My Cloud Mirror | | Cloud OS 5.26.300 | Study
+WD My Cloud Mirror | [http://wdmycloudmirror/](http://wdmycloudmirror/) | Cloud OS 5.26.300 | Study
 
 ### Routers
 
