@@ -11,7 +11,7 @@ Gonk (Curtis) | 192.168.0.131 | Win 10 | Study
 Silver Surfer (Kids) | 192.168.0.33 | Win 10 | Study
 WD My Cloud Mirror | [http://wdmycloudmirror/](http://wdmycloudmirror/) - [192.168.0.69](http://192.168.0.69) - [Docker portainer](http://192.168.0.69:9000) | Cloud OS 5.26.300 | Study
 ☝🏻 | [http://192.168.0.69:9000](http://192.168.0.69:9000) | Portainer (Docker) CE 2.18.3 | Study
-☝🏻 | [192.168.0.69:8080/admin](192.168.0.69:8080/admin) | PiHole v5.17.1 | Study
+☝🏻 | [http://192.168.0.69:8080/admin](http://192.168.0.69:8080/admin) | PiHole v5.17.1 | Study
 
 ### Routers
 
