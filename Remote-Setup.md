@@ -10,6 +10,8 @@
 
 ### MyHarmony 350 (Attic)
 
+[Installer](https://app.myharmony.com/prod/win/1.0/MyHarmony-App.msi)
+
 Function | Device | Make / Model
 -|-|-
 <kbd>DVD/Music</kbd> | Projector | Epson PowerLite Home Home Cinema 740HD
