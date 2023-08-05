@@ -15,6 +15,6 @@
 Function | Device | Make / Model
 -|-|-
 <kbd>DVD/Music</kbd> | Projector | Epson PowerLite Home Home Cinema 740HD
-<kbd>Cable/PC</kbd> | Kodi | Microsoft Windows Media Center SE
+<kbd>Cable/PC</kbd> | Kodi | Chinavasion CVSB-983
 <kbd>AVR/Game</kbd> | Receiver | Denon AVR-S540BT
 <kbd>TV/Media</kbd> | TV | Panasonic Viera TH-42PX80U
