@@ -8,7 +8,7 @@
 
 `0075`
 
-### MyHarmony 350 (Attic)
+## MyHarmony 350 (Attic)
 
 [Installer](https://app.myharmony.com/prod/win/1.0/MyHarmony-App.msi)
 
