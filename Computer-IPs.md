@@ -2,7 +2,7 @@
 
 Name | IP | OS | Location
 -|-|-|-
-Abigail (Sarah) | 192.168.0.99 | Win 10 | Attic
+Abigail (Sarah) | 192.168.0.99 | Win 11 | Attic
 Black Panther (Kids) | 192.168.0.31 | Win 10 | Study
 Gonk (Curtis) | 192.168.0.131 | Win 10 | Study
 `libreelec-master` | 192.168.0.50 | LibreElec 11.0.1 (Kodi Nexus - 20.1), SSH password `TableHorseManLamp!` | Master
