@@ -1,24 +1,12 @@
-## Purple Philips Remote
+## ONN Remote (Family)
 
 ### Vizio TV (TV button)
 
-`6471` (or was it `5581`?)
+`18010`
 
-### Samsung HTS / Blu-ray (STR button)
+### Samsung HTS / Blu-ray (tied to TV)
 
-`0075`
-
-## Silver Philips Remote
-
-[ByJasco Code List 5](https://byjasco.com/support/resource-library/ge-universal-remote-codes/cl5)
-
-### Vizio TV (TV button)
-
-`6471` (or was it `5581`?)
-
-### Samsung HTS / Blu-ray (STR button)
-
-`0075`
+`50252`
 
 ## MyHarmony 350 (Attic)
 
