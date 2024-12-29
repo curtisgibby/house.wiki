@@ -9,9 +9,9 @@ Wally | 192.168.0.142 | Ubuntu 24.04 LTS | Master
 `libreelec-master` | 192.168.0.50 | LibreElec 11.0.1 (Kodi Nexus - 20.1), SSH password `TableHorseManLamp!` | Master
 `libreelec-family` | 192.168.0.63 | LibreElec 11.0.1 (Kodi Nexus - 20.1), SSH password `TableHorseManLamp!` | Family Room
 `libreelec-attic` | 192.168.0.86 | LibreElec 11.0.3 (Kodi Nexus - 20.2), SSH password `TableHorseManLamp!` | Attic
-Silver Surfer (Kids) | 192.168.0.33 | Win 10 | Study
+Ipason (Kids) | ? | Win 11 | Study
 WD My Cloud Mirror | [http://wdmycloudmirror/](http://wdmycloudmirror/) - [192.168.0.69](http://192.168.0.69) | Cloud OS 5.26.300<br>SSH Password: `XE5kD9qAAYVAsg7` | Attic
-Magic Mirror | [192.168.86.57](http://192.168.86.57) | Raspberry Pi OS<br>SSH Password: `magicmirror` | Family Room
+Magic Mirror | [192.168.86.47](http://192.168.86.47) | Raspberry Pi OS<br>SSH Password: `magicmirror` | Family Room
 
 ### Routers
 
