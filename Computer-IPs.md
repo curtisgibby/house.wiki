@@ -17,5 +17,5 @@ Magic Mirror | [192.168.86.47](http://192.168.86.47) | Raspberry Pi OS<br>SSH Pa
 
 Name | IP | Username | Password | Location
 -|-|-|-|-
-CenturyLink Zyxel C1100Z | 192.168.0.1 | `admin` | `6eDca78b` | Basement Laundry Room
+Quantum Fiber C5500XK Modem | 192.168.0.1 | `admin` | `U4k8c3m7` | Basement Laundry Room
 Netgear Nighthawk R7000 | 192.168.0.2 | `admin` | `qQ9@DGRGxPHN6aSEBJ$H^L12` | Master Bedroom
