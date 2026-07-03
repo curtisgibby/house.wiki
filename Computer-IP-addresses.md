@@ -7,7 +7,7 @@ Gonk (Curtis) | 192.168.0.131 | Win 10 | Study
 Haley (Sarah) | 192.168.0.36 | Win 11 | Attic
 Shuri (Kids) | ? | Win 11 | Study
 Gay Panther (Kids) | ? | Win 11 | Study
-`libreelec-master` | 192.168.0.50 | LibreElec 12.2 (Kodi Omega - 21.1), SSH password `CorrectBatteryHorseStaple` | Master
+`libreelec-master` | 192.168.0.50 | LibreElec 12.2.1 (Kodi Omega - 21.1), SSH password `CorrectBatteryHorseStaple` | Master
 `libreelec-family` | 192.168.0.63 | LibreElec 12.0.2 (Kodi Omega - 21.2), SSH password `TableHorseManLamp!` | Family Room
 `libreelec-attic` | 192.168.0.86 | LibreElec 12.2.1 (Kodi Omega - 21.3), SSH password `TableHorseManLamp!` | Attic
 WD My Cloud Mirror | [http://wdmycloudmirror/](http://wdmycloudmirror/) - [192.168.0.69](http://192.168.0.69) | Cloud OS 5.26.300<br>SSH Password: `XE5kD9qAAYVAsg7` | Attic
